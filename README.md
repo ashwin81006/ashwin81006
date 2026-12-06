@@ -4,7 +4,7 @@
 
 ### Data Science Student · Software Developer · Backend & Systems
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=650&lines=C%23+%26+.NET+Development;Backend+APIs+%26+Databases;Algorithms+%26+Systems+Programming;Applied+Machine+Learning;Hardware+%26+IoT" alt="Typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=650&lines=C%23+%26+.NET+Development;Backend+APIs+%26+Real-Time+Systems;Applied+Machine+Learning+%26+Data+Science;Cross-Platform+Apps+%26+Multiplayer+Games;Open-Source+Products+on+AshyLabs" alt="Typing animation" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=ashwin81006&label=Profile%20Views&color=2ea043&style=flat-square" alt="Profile views" />
@@ -12,6 +12,7 @@
 </p>
 
 <a href="https://ashwin-siva.vercel.app">Portfolio</a> ·
+<a href="https://ashylabs.vercel.app">AshyLabs (Products)</a> ·
 <a href="https://www.linkedin.com/in/ashwinsiva08/">LinkedIn</a> ·
 <a href="https://leetcode.com/u/ASHWIN878/">LeetCode</a>
 
@@ -19,44 +20,60 @@
 
 ## `$ whoami`
 
-I'm an Integrated M.Sc. Data Science student at **PSG College of Technology**.
+I'm an Integrated M.Sc. Data Science student at **PSG College of Technology** and software developer building backend APIs, cross-platform applications, real-time networked systems, and applied ML pipelines.
 
-I enjoy building things that work beyond a demo — from backend APIs and cross-platform applications to algorithm implementations, machine learning experiments, and systems-level projects.
+- 🧩 **Software & Cross-Platform:** C#, .NET, .NET MAUI, ASP.NET Core, and Qt 6 desktop engineering
+- 🌐 **Real-Time & Networking:** Java Netty WebSockets, TCP Socket protocols, REST APIs, and P2P local transfers
+- 🗄️ **Data & Databases:** PostgreSQL, MySQL, SQL Server, Entity Framework Core, and FastAPI
+- 🤖 **Applied Machine Learning:** Anomaly detection ensembles, TreeSHAP explainability, and feature engineering
+- 🧠 **Systems & Algorithms:** C++17, compression engines (Huffman/LZW), DSA, and performance optimization
+- 📦 **Shipped Products:** Open-source desktop, Android, and web apps published on [**AshyLabs**](https://ashylabs.vercel.app)
 
-- 🧩 **Software engineering:** C#, .NET, .NET MAUI and backend development
-- 🗄️ **Data & databases:** PostgreSQL, MySQL, SQL Server and API integration
-- 🧠 **Algorithms:** DSA, graph algorithms, optimization and compression
-- 🤖 **Machine learning:** data preprocessing, anomaly detection and predictive modelling
-- ⚙️ **Systems & hardware:** C++, Java, Linux, Arduino and IoT
-- 🎯 **Current focus:** writing better code, understanding system design and building complete projects
+I prefer learning by implementing, testing, debugging, and shipping complete, usable products.
 
-I prefer learning by implementing, testing, debugging and figuring out why something works.
+## 📦 AshyLabs — Open-Source Product Suite
+
+All of my downloadable apps, games, and live web products are hosted on [**AshyLabs**](https://ashylabs.vercel.app) (`ashylabs.vercel.app`):
+
+| Product | Platform | What It Does | Links |
+|---|---|---|---|
+| **CTRLX** | Windows & Android | Mobile-to-PC wireless trackpad, soft keyboard (IME) with voice-to-text, media controller & power manager over TCP sockets | [Download](https://ashylabs.vercel.app/product.html?id=ctrlx) · [GitHub](https://github.com/ashwin81006/ctrlx) |
+| **FORGE** | Windows Desktop | Lossless compression & archive manager in C++17 & Qt 6 using Canonical Huffman, LZW, and a `.forge` container with SHA-256/CRC-32 | [Download](https://ashylabs.vercel.app/product.html?id=forge) · [GitHub](https://github.com/ashwin81006/forge) |
+| **MafiaCorp** | Windows & Android | Real-time multiplayer social deduction game with a Java Netty WebSocket engine, ASP.NET Core + PostgreSQL API & .NET MAUI client | [Download](https://ashylabs.vercel.app/product.html?id=mafiacorp) · [GitHub](https://github.com/ashwin81006/mafia-corp) |
+| **Duel Arena** | PC & Android | Online 2D turn-based multiplayer fighting game in Unity (URP), Node.js & MySQL with 1v1 room duels & knockout tournaments | [Download](https://ashylabs.vercel.app/product.html?id=duel-arena) · [GitHub](https://github.com/ashwin81006/dual-arena-game) |
+| **Zync** | Windows & Android | Zero-config QR-based peer-to-peer local Wi-Fi sharing app in .NET 10 MAUI with chunked streaming & SHA-256 verification | [Download](https://ashylabs.vercel.app/product.html?id=zync) · [GitHub](https://github.com/ashwin81006/zync) |
+| **Mind Arena** | Web App | Real-time multiplayer cognitive benchmarking platform with 5 mini-games over React 18, WebSockets & an authoritative Java TCP server | [Launch](https://mind-arena.onrender.com) · [AshyLabs](https://ashylabs.vercel.app/product.html?id=mind-arena) · [GitHub](https://github.com/ashwin81006/mind-arena) |
+
+## ⭐ Featured Research & Industry Projects
+
+- **[AWS Monitor](https://github.com/ashwin81006/aws-monitor)** — End-to-end meteorological quality control, anomaly detection, TreeSHAP explainability, and thermodynamic self-healing engine for ISRO Automatic Weather Stations (VIT Vellore), pairing a 13-feature physics-guided ML ensemble (`Isolation Forest`, `One-Class SVM`, `LOF`) with a **FastAPI** + **.NET 10 MAUI** dashboard.
+- **[MyBeat Crest](https://apps.microsoft.com/detail/9plf4g3pjk0h?hl=en-US&gl=IN)** *(Internship Project)* — Hospital management and executive analytics application built with **C#**, **.NET MAUI**, and **ASP.NET Core** for monitoring operational metrics and facility oversight.
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,java,python,js&theme=dark" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=cs,cpp,java,python,js,ts&theme=dark" alt="Programming languages" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,postgres,mysql,sqlite,fastapi,sklearn&theme=dark" alt="Frameworks and data technologies" />
+  <img src="https://skillicons.dev/icons?i=dotnet,react,nodejs,fastapi,qt,sklearn,postgres,mysql,sqlite&theme=dark" alt="Frameworks and data technologies" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,visualstudio,postman,docker&theme=dark" alt="Tools and platforms" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,visualstudio,postman,docker,cmake&theme=dark" alt="Tools and platforms" />
 </p>
 
-**Also working with:** Entity Framework Core · ASP.NET Core Web API · .NET MAUI · NumPy · Pandas · SQL Server · Swagger · Arduino · ESP8266
+**Also working with:** .NET MAUI · ASP.NET Core · Entity Framework Core · Java Netty · Unity (URP) · TreeSHAP · NumPy · Pandas · SQL Server · Swagger
 
 ## 🚀 What I Build
 
-| Area | What interests me |
+| Area | Focus |
 |---|---|
-| Application Development | Cross-platform apps, REST APIs and clean backend architecture |
-| Algorithms & Systems | Graph algorithms, compression engines, performance and memory efficiency |
-| Applied ML | Anomaly detection, classification, feature engineering and evaluation |
-| Data Engineering | SQL, data preprocessing, feature pipelines and database integration |
-| Hardware & IoT | Microcontrollers, sensor data and software-hardware integration |
+| **Software & Cross-Platform** | Native desktop & mobile apps (`.NET MAUI`, `Qt 6`), clean MVVM, and intuitive UIs |
+| **Backend & Real-Time Networking** | Scalable REST APIs (`ASP.NET Core`, `FastAPI`), WebSockets (`Java Netty`), and custom TCP protocols |
+| **Algorithms & Systems** | Lossless compression (`Huffman`, `LZW`), binary formats, memory efficiency, and concurrency |
+| **Applied Machine Learning** | Physics-guided anomaly detection, `TreeSHAP` explainability, and predictive pipelines |
+| **Multiplayer Games** | Synchronized state machines, matchmaking lobbies, and authoritative game servers |
 
 ## 📊 GitHub Overview
 
@@ -75,7 +92,6 @@ I prefer learning by implementing, testing, debugging and figuring out why somet
   </a>
 </p>
 
-
 ## 🌌 Contribution Universe
 
 <p align="center">
@@ -86,22 +102,26 @@ I prefer learning by implementing, testing, debugging and figuring out why somet
   />
 </p>
 
-
 <p align="center">
   <a href="https://github.com/ashwin81006?tab=overview">Explore my GitHub activity →</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/ashwin81006?tab=repositories">Browse repositories →</a>
+  &nbsp; · &nbsp;
+  <a href="https://ashylabs.vercel.app">Visit AshyLabs →</a>
 </p>
 
 ## 🔭 Currently Exploring
 
-`C# / .NET` · `System Design` · `DSA` · `Backend Engineering` · `Applied ML` · `IoT`
+`C# / .NET 10` · `Distributed & Real-Time Systems` · `System Design` · `DSA` · `Applied ML`
 
 ## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://ashwin-siva.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://ashylabs.vercel.app">
+    <img src="https://img.shields.io/badge/AshyLabs-00ff99?style=for-the-badge&logo=vercel&logoColor=black" alt="AshyLabs" />
   </a>
   <a href="https://www.linkedin.com/in/ashwinsiva08/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
