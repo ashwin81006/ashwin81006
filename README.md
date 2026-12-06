@@ -79,10 +79,10 @@ All of my downloadable apps, games, and live web products are hosted on [**AshyL
 
 <p align="center">
   <a href="https://github.com/ashwin81006">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=ashwin81006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&icon_color=2ea043&rank_icon=github" alt="GitHub statistics" />
+    <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=ashwin81006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&icon_color=2ea043&rank_icon=github" alt="GitHub statistics" />
   </a>
   <a href="https://github.com/ashwin81006">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwin81006&layout=compact&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&langs_count=8" alt="Most-used repository languages" />
+    <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ashwin81006&layout=compact&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&langs_count=8" alt="Most-used repository languages" />
   </a>
 </p>
 
